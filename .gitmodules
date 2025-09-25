@@ -1,0 +1,6 @@
+[submodule "go-hyper-support"]
+	path = go-hyper-support
+	url = git@bitbucket.org:smds/go-hyper-support.git
+[submodule "godelmar"]
+	path = godelmar
+	url = git@bitbucket.org:smds/godelmar.git
